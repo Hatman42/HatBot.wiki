@@ -3,6 +3,7 @@
 This command clears the messages in a channel.
 
 The code of what it does to a channel
+
 `#command5
 @client.command(pass_context=True)       
 async def clear(ctx, number):
