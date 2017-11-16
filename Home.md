@@ -6,7 +6,7 @@ This is a Discord Bot for HatCord to play around with. It is not really useful, 
 
 ## Information
 
-###### So, if i'm taking the source code, how am I supposed to use the source code for creating my bot?
+- So, if i'm taking the source code, how am I supposed to use the source code for creating my bot?
 
 Simple. This might be the unprofessional way, but you can add commands to your own bot when you're taking the source code for this.
 ![CopyAndPaste](https://github.com/Hatman42/HatBot/blob/master/content/images/wikithing.png?raw=true)
