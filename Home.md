@@ -13,6 +13,7 @@ Simple. This might be the unprofessional way, but you can add commands to your o
 Copy and paste a another command from the source code, and trying to paste it.
 
 > But i've deleted all the commands from my bot, what should I do?!?!
+
 Well, you can copy and paste this command for your bot here for a example;
 ```
 #command1
