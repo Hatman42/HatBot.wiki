@@ -1,0 +1,1 @@
+HatBot is a bot made by HatmanTheHat. Try contributing it!
