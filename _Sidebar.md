@@ -1,1 +1,2 @@
-HatBot is a bot made by HatmanTheHat. Try contributing it!
+### **HatBot**
+A bot made by Hat.
