@@ -1,0 +1,1 @@
+HatBot is a simple bot created by HatmanTheHat.
