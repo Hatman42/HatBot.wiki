@@ -23,3 +23,7 @@ async def examplesomething(ctx):
 ```
 Now when you try to do it, it does this
 ![ExampleSomething](https://github.com/Hatman42/HatBot/blob/master/content/images/Screen%20Shot%202017-11-16%20at%203.32.00%20PM.png?raw=true)
+
+DO NOTE where the part where it says "examplesomething", change it to what the users want to say so the bot can respond. To change the bots response, change the part where it says "This is a example!" to anything you want. DO not remove the 3 quotations though, since it can make a error for you're bot.
+
+You can also add custom code to your bot anything you want! It's the source code, mess around with it, do anything you want.
