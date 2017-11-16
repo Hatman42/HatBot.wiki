@@ -1,1 +1,1 @@
-HatBot is a simple bot created by HatmanTheHat.
+HatBot, a simple bot made in Python. Do anything you want with it!
