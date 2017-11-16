@@ -1,1 +1,1 @@
-HatBot, a simple bot made in Python. Do anything you want with it!
+HatBot, a bot by Hat.
